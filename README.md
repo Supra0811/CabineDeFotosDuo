@@ -3,8 +3,8 @@
 Aplicacao web para captura fotografica sincrona em tempo real entre dois utilizadores atraves de salas privadas, com geracao automatica de tiras fotograficas no formato 2x6" personalizaveis.
 
 **Demonstracao:** [cabinedefotos-364fb.web.app](https://cabinedefotos-364fb.web.app/)
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/e4cc662a-0148-4602-ae3a-45a06f4a08de" />
 
-Imagem selecionada apresentada numa caixa de luz.
 
 ---
 
