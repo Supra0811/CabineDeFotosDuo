@@ -1,48 +1,49 @@
 # Cabine de Fotos Duo
 
-Aplicacao web para captura fotografica sincrona em tempo real entre dois utilizadores atraves de salas privadas, com geracao automatica de tiras fotograficas no formato 2x6" personalizaveis.
+Web application for real-time synchronous photo capture between two users via private rooms, featuring automatic generation of customizable 2x6" photo strips.
 
-**Demonstracao:** [cabinedefotos-364fb.web.app](https://cabinedefotos-364fb.web.app/)
-<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/e4cc662a-0148-4602-ae3a-45a06f4a08de" />
+**Live Demo:** [cabinedefotos-364fb.web.app](https://cabinedefotos-364fb.web.app/)
+
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/16a0aaeb-8675-473c-b31b-127d49e09ffe" />
 
 
 ---
 
-## Visao Geral
+## Overview
 
-O **Cabine de Fotos Duo** resolve o desafio da captura fotografica remota conjunta, permitindo que um anfitriao (*Host*) crie uma sessao e partilhe um codigo alfanumerico de 6 caracteres com um convidado. A aplicacao sincroniza os disparos das camaras e compila as capturas numa tira fotografica pronta a descarregar.
+**Cabine de Fotos Duo** solves the challenge of remote joint photo capture, allowing a host to create a session and share a 6-character alphanumeric code with a guest. The application synchronizes camera triggers and compiles the captures into a downloadable photo strip.
 
-## Funcionalidades Principais
+## Key Features
 
-* **Gestao de Salas:** Criacao de sessoes privadas (Host) e acesso imediato via codigo unico de 6 digitos (Convidado).
-* **Captura Sincrona:** Coordenacao do temporizador e disparo remoto entre os participantes ligados a mesma sala.
-* **Composicao Visual (2x6"):** Pre-visualizacao em tempo real e montagem automatica das fotografias no formato classico de cabine.
-* **Personalizacao de Molduras:** Selecao de temas, padroes graficos e aplicacao automatica da data na tira final.
-* **Exportacao Local:** Geracao e transferencia direta da imagem final no navegador sem necessidade de processamento externo.
+* **Room Management:** Private session creation (Host) and instant access via a unique 6-character code (Guest).
+* **Synchronous Capture:** Timer coordination and remote shutter trigger between participants connected to the same room.
+* **Visual Composition (2x6"):** Real-time preview and automatic assembly of photos in the classic photo booth strip format.
+* **Frame Customization:** Selection of themes, graphic patterns, and automatic date stamping on the final strip.
+* **Local Export:** Direct generation and download of the final image in the browser without external server processing.
 
-## Arquitetura e Tecnologias
+## Architecture and Technologies
 
 * **Front-end:** HTML5, CSS3, JavaScript (ES6+)
-* **Processamento Grafico:** HTML5 Canvas API para manipulacao de imagem, composicao de grelha e renderizacao da tira final
-* **Comunicacao e Media:** WebRTC / MediaDevices API para acesso e transmissao de fluxo de video
-* **Infraestrutura e Alojamento:** Firebase Hosting e sincronizacao de estado em tempo real
+* **Graphics Processing:** HTML5 Canvas API for image manipulation, grid composition, and final strip rendering
+* **Media and Communication:** WebRTC / MediaDevices API for camera access and video stream handling
+* **Infrastructure and Hosting:** Firebase Hosting and real-time state synchronization
 
-## Estrutura do Projeto
+## Project Structure
 
-* `index.html` - Estrutura principal da aplicacao e interface de sala
-* `404.html` - Pagina de redirecionamento para rotas invalidas
-* `firebase.json` - Configuracoes de deploy e regras do Firebase Hosting
-* `logo.png` - Identidade visual da aplicacao
-* `preview.jpg` - Imagem de demonstracao para documentacao
+* `index.html` - Main application structure and room interface
+* `404.html` - Redirect page for invalid routes
+* `firebase.json` - Firebase Hosting deployment configurations and rules
+* `logo.png` - Application visual identity
+* `preview.jpg` - Demonstration image for documentation
 
-## Execucao Local
+## Local Setup
 
-1. Clonar o repositorio: `git clone https://github.com/Supra0811/cabinedefotos.git`
-2. Aceder ao diretorio do projeto: `cd cabinedefotos`
-3. Iniciar um servidor HTTP local (necessario para permissoes da camara): `npx serve .`
+1. Clone the repository: `git clone https://github.com/Supra0811/cabinedefotos.git`
+2. Navigate to the project directory: `cd cabinedefotos`
+3. Start a local HTTP server (required for camera / `MediaDevices API` permissions): `npx serve .`
 
-## Autor
+## Author
 
-**Joao Pedro Fonseca Faria**
+**João Pedro Fonseca Faria**
 * GitHub: [@Supra0811](https://github.com/Supra0811)
-* Contacto: joao.pedro.fonseca.faria@gmail.com
+* Contact: joao.pedro.fonseca.faria@gmail.com
